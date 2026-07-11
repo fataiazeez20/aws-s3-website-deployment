@@ -1,0 +1,29 @@
+</> CSS
+
+html {
+    background-color: lightblue; 
+}
+
+body {
+    background-color: lightblue; 
+    min-height: 100%;
+
+}
+
+body {
+    font-family; Arial, sans-serif;
+}
+
+h1 {
+    color: green; 
+}
+
+h2 {
+    color: red; 
+}
+
+p {
+    color: gray;
+
+p {
+    font-size: 20px;
